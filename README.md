@@ -208,6 +208,7 @@ A curated list of awesome JSON datasets that don't require authentication.
 > Pro Tip: you can append `.json` to any subreddit url.
 
 ## Travel
+* [Warnely Country Risk (180 countries, composite travel-safety score)](https://warnely.com/api/v1/countries) — CC BY 4.0. OpenAPI 3.1 spec at https://warnely.com/openapi.json. Combines UK FCDO + US State Department + Global Peace Index + World Bank Worldwide Governance Indicators + live incident wire.
 * [Monthly Airline Delays by Airport, 2003-2016](https://think.cs.vt.edu/corgis/datasets/json/airlines/airlines.json)
 * FAA Airport Status
   * [SFO](http://services.faa.gov/airport/status/SFO?format=application/json)
